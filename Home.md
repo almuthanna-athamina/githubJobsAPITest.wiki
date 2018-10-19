@@ -1,4 +1,4 @@
-# QA Challenge
+# GitHub Jobs API Test
 ## Description
 I have used the Cucumber framework with ruby because it is the easiest to install and run. The tests all exist in one feature file.
 
