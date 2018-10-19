@@ -9,7 +9,7 @@ I have used the Cucumber framework with Ruby because it is the easiest to instal
 1. Run `cucumber -f html -o Results.html -f progress` (you can change this command depending on what format you want the output to be in)
 1. An HTML report will be generated in the root folder which contains all the test results
 
-**Note:** you need to have Ruby on your machine
+**Note:** you need to have Ruby and Bundler on your machine
 
 ## Issues Found
 While writing the tests I have noticed the following issues:
