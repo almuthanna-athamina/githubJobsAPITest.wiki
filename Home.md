@@ -1,6 +1,6 @@
 # GitHub Jobs API Test
 ## Description
-I have used the Cucumber framework with ruby because it is the easiest to install and run. The tests all exist in one feature file.
+I have used the Cucumber framework with Ruby because it is the easiest to install and run. The tests all exist in one feature file.
 
 ## Running The Tests
 1. To run the tests please follow the below instructions:
